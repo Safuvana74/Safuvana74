@@ -1,58 +1,48 @@
-Hi, I’m Safuvana! 👋
+# Hi, I'm Safuvana! 👋
 
-Data Analyst | Data Science & AI | HR Analytics
+### Data Analyst | HR Analyst | Data Science & AI
 
-I’m an MBA graduate specializing in Human Resources and Finance, with professional experience in HR and Administration.
+MBA graduate specializing in Human Resources and Finance, with professional experience in HR, administration and payroll.
 
-I completed a 10-month training program in Data Science and Artificial Intelligence, specializing in AI Engineering. I’m passionate about using data and technology to solve real-world problems.
+I completed a 10-month training program in Data Science and Artificial Intelligence, specializing in AI Engineering at DataMites, Bangalore.
 
-🎓 Education
+I'm passionate about combining business knowledge, data analytics and technology to solve real-world problems.
 
-* MBA – Human Resources & Finance
-* Data Science & AI Engineering – DataMites, Bangalore
+### 🎓 Education
+- MBA – Human Resources & Finance
+- Data Science & AI Engineering – DataMites, Bangalore
 
-💻 Areas of Interest
+### 💻 Technical Skills
+- Python (Foundational)
+- SQL (Foundational)
+- Microsoft Excel
+- Power BI
+- Machine Learning
+- Deep Learning
+- Data Cleaning & Exploratory Data Analysis
+- Data Visualization
 
-* Data Analytics
-* Machine Learning
-* Artificial Intelligence
-* HR Analytics
-* Data Visualization
+### 🚀 Featured Projects
 
-🚀 Featured Projects
+1. **Customer Transaction Prediction** – Machine Learning classification project.
+2. **Hindi Sign Language Recognition** – Deep Learning and Computer Vision.
+3. **Pneumonia Detection** – Chest X-ray classification using CNN.
+4. **Retinopathy Detection** – Diabetic Retinopathy detection using Deep Learning.
+5. **House Price Prediction** – Machine Learning regression project.
 
-* Hindi Sign Language Recognition
-* Pneumonia Chest X-ray Classification
-* Traffic Sign Detection
-* Rainfall Time Series Forecasting
+### 🎯 Career Interests
+- Data Analyst
+- HR Analyst
+- AI / Machine Learning Roles
 
-🎯 Career Interests
+### 📚 Currently Learning
+- Improving Python and SQL skills
+- Practising Machine Learning
+- Building practical data analytics projects
 
-* Data Analyst
-* HR Analyst
-* AI / Machine Learning Roles
+### 🤝 Let's Connect
 
-🤝 Let’s Connect
+- **LinkedIn:** https://www.linkedin.com/in/safuvana-c-661127218
+- **GitHub:** https://github.com/Safuvana74
 
-* LinkedIn: https://www.linkedin.com/in/safuvana-c-661127218
-
-I’m continuously learning, building projects and exploring opportunities in Data Analytics and Artificial Intelligence.
-
-🛠️ Technical Skills
-
-* Python (Beginner)
-* SQL (Beginner)
-* Excel (Beginner)
-* Power BI (Beginner)
-* Machine Learning (Beginner)
-* Deep Learning (Beginner)
-* Data Visualization
-* Data Cleaning
-* Exploratory Data Analysis (EDA)
-
-📚 Currently Learning
-
-* Improving Python and SQL skills
-* Practising Machine Learning
-* Building real-world Data Analytics and AI projects
-* Developing my GitHub portfolio
+I'm continuously learning, developing my technical skills and exploring opportunities to grow in Data Analytics and Artificial Intelligence.
