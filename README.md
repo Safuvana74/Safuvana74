@@ -37,3 +37,22 @@ I completed a 10-month training program in Data Science and Artificial Intellige
 * LinkedIn: https://www.linkedin.com/in/safuvana-c-661127218
 
 I’m continuously learning, building projects and exploring opportunities in Data Analytics and Artificial Intelligence.
+
+🛠️ Technical Skills
+
+* Python (Beginner)
+* SQL (Beginner)
+* Excel (Beginner)
+* Power BI (Beginner)
+* Machine Learning (Beginner)
+* Deep Learning (Beginner)
+* Data Visualization
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+
+📚 Currently Learning
+
+* Improving Python and SQL skills
+* Practising Machine Learning
+* Building real-world Data Analytics and AI projects
+* Developing my GitHub portfolio
