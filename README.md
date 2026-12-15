@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I’m Safuvana! 👋
 
-<!--
-**Safuvana74/Safuvana74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | Data Science & AI | HR Analytics
 
-Here are some ideas to get you started:
+I’m an MBA graduate specializing in Human Resources and Finance, with professional experience in HR and Administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I completed a 10-month training program in Data Science and Artificial Intelligence, specializing in AI Engineering. I’m passionate about using data and technology to solve real-world problems.
+
+🎓 Education
+
+* MBA – Human Resources & Finance
+* Data Science & AI Engineering – DataMites, Bangalore
+
+💻 Areas of Interest
+
+* Data Analytics
+* Machine Learning
+* Artificial Intelligence
+* HR Analytics
+* Data Visualization
+
+🚀 Featured Projects
+
+* Hindi Sign Language Recognition
+* Pneumonia Chest X-ray Classification
+* Traffic Sign Detection
+* Rainfall Time Series Forecasting
+
+🎯 Career Interests
+
+* Data Analyst
+* HR Analyst
+* AI / Machine Learning Roles
+
+🤝 Let’s Connect
+
+* LinkedIn: https://www.linkedin.com/in/safuvana-c-661127218
+
+I’m continuously learning, building projects and exploring opportunities in Data Analytics and Artificial Intelligence.
